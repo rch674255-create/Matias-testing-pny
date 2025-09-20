@@ -1,0 +1,72 @@
+body{
+    background-color: black; 
+    /* margin: 0px; */
+    margin: 0;
+    color: rgb(255, 255, 255);
+   
+}
+/* nav{
+    background-color: rgb(0, 0, 0);
+    color: white;
+     display: flex;
+     flex-direction: row;
+     align-items: center;
+     justify-content: space-between;
+} */
+a{
+  text-decoration: none;
+  color: white;
+}
+.container{
+  display: flex;  
+  justify-content: space-between !important; 
+  flex-direction: row;
+   padding: 35px;
+   align-items: center ;
+
+   position: fixed;
+   top: -5%;
+   left: 0%;
+   color: white;
+}
+.Matias{
+   color: white;
+   font-size: 30px;
+   margin-left: 20px; 
+ 
+}
+.ul{
+   display: flex;
+   gap: 20px;
+   color: white;
+   position: relative;
+   left: -65px;
+   margin-left: 300px;
+   
+}
+.li{
+    list-style: none;
+    font-size: 25px;
+}
+.b{
+color: rgb(210, 255, 119) !important;
+list-style: none;
+  font-size: 25px;
+}
+  .button{
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
+    background-color: rgb(210, 255, 119);
+    color: black;
+    border: 1px solid rgb(210, 255, 119);
+    margin-left: 100px;
+    font-size: 17px;
+  }
+.logo{
+    position: relative;
+    left: 10px;
+    height: 35px;
+    width: 30px;
+} 

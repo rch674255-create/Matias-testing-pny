@@ -1,0 +1,35 @@
+body{
+  background-image: url('/src/assets/photos/services.bg.jpg');
+  background-size: cover;
+}
+.services_logo{
+  color: white;
+  font-size: 40px;
+  font-weight: 800;
+  margin-left: 200px;
+  margin-top: 550px;
+}
+.services_world{
+  color: white;
+  font-size: 25px;
+  font-weight: 500;
+  margin-left: 200px;
+  margin-top: -20px;
+}
+.services_p{
+  color: white;
+  font-size: 15px;
+  font-weight: 200;
+  margin-left: 200px;
+  margin-top: 10px;
+}
+.services_button{
+  color: white;
+  background-color: transparent;
+  padding-left: 35px;
+  padding-right: 35px;
+  font-size: 15px;
+  font-weight: 200;
+  margin-left: 200px;
+  margin-top: 80px;
+}

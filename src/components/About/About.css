@@ -1,0 +1,39 @@
+body{
+  background-image: url('/src/assets/photos/about.bg.jpg');
+  background-size: cover;
+   margin-top: -340px;
+   height: 800px;
+   width: 800px;
+   color: white;
+}
+.about{
+  text-align: center;
+  margin-top: 500px;
+}
+.ab_social{
+  font-size: 55px;
+  font-weight: 100;
+}
+.ab_baner{
+  font-size: 55px;
+  font-weight: 900;
+   margin-right: 140px;
+   position: relative;
+   left: 150px;
+  top: -50px;
+}
+.ab_title{
+  font-size: 30px;
+  font-weight: 900;
+  margin-right: 40px;
+  margin-top: -100px;
+}
+.ab_lorem{
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+    /* position: relative;
+    top: -20px; */
+    margin-left: 150px;
+    margin-top: -0px;
+  }

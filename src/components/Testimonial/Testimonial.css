@@ -1,0 +1,37 @@
+body{
+  background-image: url('/src/assets/photos/testi.bg.jpg');
+  background-size: cover;
+  width: 1500px;
+}
+.testi_logo{
+  color: #C9F31D;
+  font-size: 50px;
+  font-weight: 800;
+  margin-left: 92px;
+    margin-top: 460px;
+}
+.testi_pera{
+  margin-left: 97px;
+    margin-top: -25px;
+  font-size: 14px;
+  font-weight: 200px;
+}
+.div_parent{
+  display: flex;
+  gap: 20px;
+   justify-content: space-around;
+   margin-top: 100px;
+}
+.div1{
+  height: 200px;
+  width: 300px;
+  border: 1px solid white;
+}
+.testi_h2{
+  color: #C9F31D;
+  text-align: center;
+  margin-left: 0px;
+}
+.testi_p{
+   text-align: center;
+}

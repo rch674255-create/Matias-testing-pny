@@ -1,0 +1,62 @@
+body{
+  background-image: url('/src/assets/photos/blog.bg.png');
+  background-size: cover;
+}
+.blog_parent{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 400px;
+}
+.blog_logo{
+  font-weight: 600; 
+  font-size: 35px;
+  margin-left: 140px;
+}
+/* .blog_ul{
+  display: flex;
+  gap: 40px;
+}
+.blog_li{
+  list-style: none;
+  font-size: 18px;
+  font-weight: 600;
+} */
+.blog_button{
+  padding: 10px;
+  font-size: 18px;
+  font-weight: 400;
+  padding-left: 17px;
+  padding-right: 17px;
+}
+.blog_business{
+  font-size: 55px;
+  font-weight: 900;
+  text-align: center;
+  margin-top: 70px;
+}
+.blog_development{
+  font-size: 33px;
+  font-weight: 400;
+  text-align: center;
+  margin-top: -35px;
+
+}
+.blog_p{
+  font-size: 17px;
+  font-weight: 300;
+  text-align: center;
+  margin-top: 0px;
+}
+.blog_learn{
+  background-color: rgb(210, 255, 119);
+  color: black;
+  border-radius: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  align-items: center;
+  margin-top: 40px;
+  margin-left: 630px;
+  font-size: 20px;
+  font-weight: 600;
+}

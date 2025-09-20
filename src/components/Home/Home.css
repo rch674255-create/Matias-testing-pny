@@ -1,0 +1,51 @@
+.body {
+background-image: url('/src/assets/photos/back.jpg' );
+background-size: cover;
+color: rgb(255, 255, 255);
+height: 1000px;
+width: 1480px; 
+
+} 
+.currently{
+  font-size: 23px;
+   font-weight: 180;
+    margin-left: 100px; 
+    color: white;
+    margin-top: 420px;
+}
+.creative{
+  font-size:80px; 
+  font-weight: 800; 
+  margin-left: 100px; 
+  margin-top: 100px; 
+  color: white;
+}
+.no{
+  margin-left: 100px; 
+  font-size: 20px; 
+  font-weight: 200;
+}
+.work1{
+  margin-left: 9%;
+}
+.work2{
+  margin-left: 15%; 
+  margin-top: 5%;
+}
+.process{
+  margin-left: 15%; 
+  margin-top: 1%; 
+  font-size: 15px;
+}
+.c{
+   margin-left: 70%;
+   margin-top: -30%;
+}
+.de{
+   height: 55px;
+   width: 55px;
+   background-color: rgb(38, 36, 36);
+   border-radius: 50%;
+   margin-left: 22%;
+   margin-top: -4%;
+} 

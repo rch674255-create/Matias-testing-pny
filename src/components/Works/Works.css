@@ -1,0 +1,63 @@
+body{
+  background-image: url('/src/assets/photos/Works.bg.jpg');
+  background-size: cover;
+}
+.works_img{
+ background-image: url('/src/assets/photos/works.old.man.png');
+ margin-left: -60px;
+ margin-top: -20px;
+ height: 500px;
+ width: 400px;
+}
+.works_img{
+   margin-left: 920px;
+   margin-top: 480px;
+}
+.works_logo{
+color: rgb(255, 255, 255);
+font-size: 25px;
+font-weight: 900;
+margin-left: 140px;
+margin-top: -550px;
+}
+.works_web{
+  color: rgb(255, 255, 255);
+  font-weight: 600;
+  font-size: 40px;
+  margin-top: 100px;
+  margin-left: 140px;
+}
+.works_banner{
+  color: rgb(255, 255, 255);
+  font-weight: 800;
+  font-size: 40px;
+  margin-top: -43px;
+  margin-left: 140px;
+}
+.works_template{
+  color: rgb(255, 255, 255);
+  font-weight: 800;
+  font-size: 40px;
+  margin-top: -43px;
+  margin-left: 140px;
+}
+.works_lorem{
+  color: rgb(255, 255, 255);
+  font-weight: 200;
+  font-size: 14px;
+  margin-top: -30px;
+  margin-left: 145px;
+}
+.works_button{
+  color: black;
+  background-color: rgb(210, 255, 119);
+  border: 1px solid rgb(210, 255, 119);
+  border-radius: 20px;
+  padding: 12px;
+  padding-left: 50px;
+  padding-right: 50px;
+  font-weight: 600;
+  font-size: 20px;
+  margin-top: 100px;
+  margin-left: 140px;
+}
